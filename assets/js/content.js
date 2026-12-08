@@ -67,8 +67,10 @@ const CONTENT = {
       lead: "Nuestro proyecto insignia. Desde 2024, cada año llevamos a estudiantes de enseñanza media desde Chile a Suecia para vivir la Semana del Premio Nobel, acercándolos a la ciencia de primer nivel y a las personas que la hacen posible.",
       // Estado de la edición en curso — actualizar cuando haya novedades.
       statusLabel: "Edición 2026 · En Suecia",
-      status: "¡Catalina Álvarez Chiguay, de la Región de Aysén, y Millaray Orrego Muñoz, de la Región de Atacama, ganadoras de Explora Nobel 2026, ya llegaron a Estocolmo-Arlanda! Les espera una semana llena de actividades de investigación y de turismo ligadas a la Semana del Premio Nobel: visitas a laboratorios y universidades, encuentros con la comunidad científica chilena en Suecia y un paseo por las luces de Nobel Week Lights.",
-      videoCaption: "Llegada a Estocolmo-Arlanda · Edición 2026",
+      status: "¡Catalina Álvarez Chiguay, de la Región de Aysén, y Millaray Orrego Muñoz, de la Región de Atacama, ganadoras de Explora Nobel 2026, ya llegaron a Estocolmo! Les espera una semana llena de actividades de investigación y de turismo ligadas a la Semana del Premio Nobel: visitas a laboratorios y universidades, encuentros con la comunidad científica chilena en Suecia y un paseo por las luces de Nobel Week Lights.",
+      videoCaption: "Llegada a Estocolmo · Edición 2026",
+      // Estas palabras de `status` se vuelven un enlace a `link` (deben aparecer tal cual).
+      statusLink: { text: "un paseo por las luces de Nobel Week Lights", link: "https://aichis-org.github.io/assets/docs/siguiendo-la-luz-nobel-week-lights-2026.pdf" },
       editionsLabel: "Recursos por edición",
       noResources: "Aún no hay recursos para esta edición.",
     },
@@ -182,10 +184,11 @@ const CONTENT = {
     explora: {
       title: "Explora Nobel",
       lead: "Our flagship project. Every year since 2024 we have brought high-school students from Chile to Sweden to experience Nobel Prize Week, bringing them closer to world-class science and the people who make it happen.",
-      videoCaption: "Arrival at Stockholm Arlanda · 2026 edition",
+      videoCaption: "Arrival in Stockholm · 2026 edition",
+      statusLink: { text: "a walk through the Nobel Week Lights", link: "https://aichis-org.github.io/assets/docs/siguiendo-la-luz-nobel-week-lights-2026.pdf" },
       // Status of the edition under way — update when there is news.
       statusLabel: "2026 edition · In Sweden",
-      status: "Catalina Álvarez Chiguay, from the Aysén Region, and Millaray Orrego Muñoz, from the Atacama Region, the winners of Explora Nobel 2026, have landed at Stockholm Arlanda! Ahead of them is a week full of research activities and sightseeing around Nobel Prize Week: visits to laboratories and universities, meetings with the Chilean scientific community in Sweden, and a walk through the Nobel Week Lights.",
+      status: "Catalina Álvarez Chiguay, from the Aysén Region, and Millaray Orrego Muñoz, from the Atacama Region, the winners of Explora Nobel 2026, have arrived in Stockholm! Ahead of them is a week full of research activities and sightseeing around Nobel Prize Week: visits to laboratories and universities, meetings with the Chilean scientific community in Sweden, and a walk through the Nobel Week Lights.",
       editionsLabel: "Resources by edition",
       noResources: "No resources for this edition yet.",
     },
@@ -299,10 +302,11 @@ const CONTENT = {
     explora: {
       title: "Explora Nobel",
       lead: "Vårt flaggskeppsprojekt. Varje år sedan 2024 tar vi med gymnasieelever från Chile till Sverige för att uppleva Nobelveckan och komma närmare vetenskap i världsklass och de människor som gör den möjlig.",
-      videoCaption: "Ankomsten till Stockholm Arlanda · 2026 års upplaga",
+      videoCaption: "Ankomsten till Stockholm · 2026 års upplaga",
+      statusLink: { text: "en promenad bland Nobel Week Lights", link: "https://aichis-org.github.io/assets/docs/siguiendo-la-luz-nobel-week-lights-2026.pdf" },
       // Status för den pågående upplagan — uppdatera när det finns nyheter.
       statusLabel: "2026 års upplaga · I Sverige",
-      status: "Catalina Álvarez Chiguay, från regionen Aysén, och Millaray Orrego Muñoz, från regionen Atacama, vinnarna av Explora Nobel 2026, har landat på Stockholm Arlanda! Framför dem väntar en vecka full av forskningsaktiviteter och turism kring Nobelveckan: besök på laboratorier och universitet, möten med det chilenska forskarsamhället i Sverige och en promenad bland Nobel Week Lights.",
+      status: "Catalina Álvarez Chiguay, från regionen Aysén, och Millaray Orrego Muñoz, från regionen Atacama, vinnarna av Explora Nobel 2026, har kommit till Stockholm! Framför dem väntar en vecka full av forskningsaktiviteter och turism kring Nobelveckan: besök på laboratorier och universitet, möten med det chilenska forskarsamhället i Sverige och en promenad bland Nobel Week Lights.",
       editionsLabel: "Resurser per upplaga",
       noResources: "Inga resurser för den här upplagan ännu.",
     },
@@ -516,12 +520,12 @@ const EXPLORA_EDITIONS = [
           sv: "Catalina och Millaray har kommit till Sverige!",
         },
         description: {
-          es: "Video corto · Su llegada a Estocolmo-Arlanda.",
-          en: "Short video · Their arrival at Stockholm Arlanda.",
-          sv: "Kort video · Ankomsten till Stockholm Arlanda.",
+          es: "Video corto · Su llegada a Estocolmo.",
+          en: "Short video · Their arrival in Stockholm.",
+          sv: "Kort video · Ankomsten till Stockholm.",
         },
         link: "https://www.youtube.com/shorts/_Y4DeO458VU",
-        image: "assets/img/explora/2026-arrival-arlanda.jpg",
+        image: "assets/img/explora/2026-arrival-stockholm.jpg",
       },
       {
         date: "2026-12-08",

@@ -97,6 +97,17 @@
   let exploraYear = null;
 
   function renderExplora(lang) {
+    // the status is plain text, except for the words in statusLink, which
+    // become a link (e.g. to a guide for the week)
+    const { status, statusLink } = CONTENT[lang].explora;
+    const statusEl = document.querySelector(".explora-status-text");
+    const at = statusLink && statusLink.text ? String(status).indexOf(statusLink.text) : -1;
+    if (statusEl && at >= 0) {
+      statusEl.innerHTML = esc(status.slice(0, at)) +
+        `<a href="${safeUrl(statusLink.link)}" target="_blank" rel="noopener">${esc(statusLink.text)}</a>` +
+        esc(status.slice(at + statusLink.text.length));
+    }
+
     const tabs = document.getElementById("explora-editions");
     const panel = document.getElementById("explora-panel");
     if (!tabs || !panel || !EXPLORA_EDITIONS.length) return;
