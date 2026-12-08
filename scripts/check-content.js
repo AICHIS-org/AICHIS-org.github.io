@@ -63,6 +63,15 @@ if (!CONTENT || LANGS.some((l) => !CONTENT[l])) {
   }
 }
 
+// the words of explora.statusLink must appear in explora.status, or no link shows
+for (const lang of LANGS) {
+  const explora = (CONTENT && CONTENT[lang] && CONTENT[lang].explora) || {};
+  const link = explora.statusLink;
+  if (link && link.text && !String(explora.status || "").includes(link.text)) {
+    errors.push(`CONTENT.${lang}.explora.statusLink.text "${link.text}" is not written exactly like that in explora.status`);
+  }
+}
+
 /* --- 2. Any inline { es, en, sv } object must have all three ---------- */
 function checkTranslationLeaves(obj, pathStr) {
   if (obj === null || typeof obj !== "object") return;

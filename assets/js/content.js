@@ -66,9 +66,11 @@ const CONTENT = {
       title: "Explora Nobel",
       lead: "Nuestro proyecto insignia. Desde 2024, cada año llevamos a estudiantes de enseñanza media desde Chile a Suecia para vivir la Semana del Premio Nobel, acercándolos a la ciencia de primer nivel y a las personas que la hacen posible.",
       // Estado de la edición en curso — actualizar cuando haya novedades.
-      statusLabel: "Edición 2026 · Ganadoras anunciadas",
-      status: "Catalina Álvarez Chiguay, de la Región de Aysén, y Millaray Orrego Muñoz, de la Región de Atacama, son las ganadoras de Explora Nobel 2026. Viajarán a Suecia la semana del 7 de diciembre de 2026 para vivir la Semana Nobel, visitar laboratorios y universidades, y reunirse con la comunidad científica chilena en Suecia.",
-      videoCaption: "Anuncio de las ganadoras · Edición 2026",
+      statusLabel: "Edición 2026 · En Suecia",
+      status: "¡Catalina Álvarez Chiguay, de la Región de Aysén, y Millaray Orrego Muñoz, de la Región de Atacama, ganadoras de Explora Nobel 2026, ya llegaron a Estocolmo! Les espera una semana llena de actividades de investigación y de turismo ligadas a la Semana del Premio Nobel: visitas a laboratorios y universidades, encuentros con la comunidad científica chilena en Suecia y un paseo por las luces de Nobel Week Lights.",
+      videoCaption: "Llegada a Estocolmo · Edición 2026",
+      // Estas palabras de `status` se vuelven un enlace a `link` (deben aparecer tal cual).
+      statusLink: { text: "un paseo por las luces de Nobel Week Lights", link: "https://aichis-org.github.io/assets/docs/siguiendo-la-luz-nobel-week-lights-2026.pdf" },
       editionsLabel: "Recursos por edición",
       noResources: "Aún no hay recursos para esta edición.",
     },
@@ -182,10 +184,11 @@ const CONTENT = {
     explora: {
       title: "Explora Nobel",
       lead: "Our flagship project. Every year since 2024 we have brought high-school students from Chile to Sweden to experience Nobel Prize Week, bringing them closer to world-class science and the people who make it happen.",
-      videoCaption: "Winners announcement · 2026 edition (in Spanish)",
+      videoCaption: "Arrival in Stockholm · 2026 edition",
+      statusLink: { text: "a walk through the Nobel Week Lights", link: "https://aichis-org.github.io/assets/docs/siguiendo-la-luz-nobel-week-lights-2026.pdf" },
       // Status of the edition under way — update when there is news.
-      statusLabel: "2026 edition · Winners announced",
-      status: "Catalina Álvarez Chiguay, from the Aysén Region, and Millaray Orrego Muñoz, from the Atacama Region, are the winners of Explora Nobel 2026. They will travel to Sweden in the week of 7 December 2026 to experience Nobel Week, visit laboratories and universities, and meet the Chilean scientific community in Sweden.",
+      statusLabel: "2026 edition · In Sweden",
+      status: "Catalina Álvarez Chiguay, from the Aysén Region, and Millaray Orrego Muñoz, from the Atacama Region, the winners of Explora Nobel 2026, have arrived in Stockholm! Ahead of them is a week full of research activities and sightseeing around Nobel Prize Week: visits to laboratories and universities, meetings with the Chilean scientific community in Sweden, and a walk through the Nobel Week Lights.",
       editionsLabel: "Resources by edition",
       noResources: "No resources for this edition yet.",
     },
@@ -299,10 +302,11 @@ const CONTENT = {
     explora: {
       title: "Explora Nobel",
       lead: "Vårt flaggskeppsprojekt. Varje år sedan 2024 tar vi med gymnasieelever från Chile till Sverige för att uppleva Nobelveckan och komma närmare vetenskap i världsklass och de människor som gör den möjlig.",
-      videoCaption: "Vinnarna presenteras · 2026 års upplaga (på spanska)",
+      videoCaption: "Ankomsten till Stockholm · 2026 års upplaga",
+      statusLink: { text: "en promenad bland Nobel Week Lights", link: "https://aichis-org.github.io/assets/docs/siguiendo-la-luz-nobel-week-lights-2026.pdf" },
       // Status för den pågående upplagan — uppdatera när det finns nyheter.
-      statusLabel: "2026 års upplaga · Vinnarna utsedda",
-      status: "Catalina Álvarez Chiguay, från regionen Aysén, och Millaray Orrego Muñoz, från regionen Atacama, är vinnarna av Explora Nobel 2026. De reser till Sverige veckan som börjar den 7 december 2026 för att uppleva Nobelveckan, besöka laboratorier och universitet och träffa det chilenska forskarsamhället i Sverige.",
+      statusLabel: "2026 års upplaga · I Sverige",
+      status: "Catalina Álvarez Chiguay, från regionen Aysén, och Millaray Orrego Muñoz, från regionen Atacama, vinnarna av Explora Nobel 2026, har kommit till Stockholm! Framför dem väntar en vecka full av forskningsaktiviteter och turism kring Nobelveckan: besök på laboratorier och universitet, möten med det chilenska forskarsamhället i Sverige och en promenad bland Nobel Week Lights.",
       editionsLabel: "Resurser per upplaga",
       noResources: "Inga resurser för den här upplagan ännu.",
     },
@@ -475,7 +479,7 @@ const EXPLORA_EDITIONS = [
   },
   {
     year: "2026",
-    label: { es: "Ganadoras anunciadas", en: "Winners announced", sv: "Vinnarna utsedda" },
+    label: { es: "En Suecia", en: "In Sweden", sv: "I Sverige" },
     state: "upcoming",
     resources: [
       {
@@ -507,6 +511,36 @@ const EXPLORA_EDITIONS = [
         },
         link: "https://www.youtube.com/shorts/xxMEhad29S4",
         image: "assets/img/explora/2026-winners-announcement.jpg",
+      },
+      {
+        date: "2026-12-07",
+        title: {
+          es: "¡Catalina y Millaray llegaron a Suecia!",
+          en: "Catalina and Millaray have arrived in Sweden!",
+          sv: "Catalina och Millaray har kommit till Sverige!",
+        },
+        description: {
+          es: "Video corto · Su llegada a Estocolmo.",
+          en: "Short video · Their arrival in Stockholm.",
+          sv: "Kort video · Ankomsten till Stockholm.",
+        },
+        link: "https://www.youtube.com/shorts/_Y4DeO458VU",
+        image: "assets/img/explora/2026-arrival-stockholm.jpg",
+      },
+      {
+        date: "2026-12-08",
+        title: {
+          es: "Siguiendo la luz: el paseo por Nobel Week Lights 2026",
+          en: "Following the light: the Nobel Week Lights 2026 walk",
+          sv: "Följ ljuset: promenaden genom Nobel Week Lights 2026",
+        },
+        description: {
+          es: "Guía (PDF) · El recorrido nocturno por Estocolmo de esta Semana Nobel, con mapa y 8 paradas.",
+          en: "Guide (PDF, in Spanish) · The evening tour of Stockholm this Nobel Week, with a map and 8 stops.",
+          sv: "Guide (pdf, på spanska) · Kvällsturen genom Stockholm under Nobelveckan, med karta och 8 stopp.",
+        },
+        link: "https://aichis-org.github.io/assets/docs/siguiendo-la-luz-nobel-week-lights-2026.pdf",
+        image: "assets/img/explora/2026-nobel-week-lights-guide.jpg",
       },
     ],
   },
@@ -1518,9 +1552,24 @@ const PARTNERS = [
    Each resource has a title, a short description and a link.
    Titles and descriptions can be translated per language.
    To add a resource, copy one { ... } block and edit the values.
+   To share a file (e.g. a PDF), save it in assets/docs/ and link to it with
+   its full address: https://aichis-org.github.io/assets/docs/<file name>
    ========================================================================= */
 
 const RESOURCES = [
+  {
+    title: {
+      es: "Siguiendo la luz: un paseo por Nobel Week Lights 2026",
+      en: "Following the light: a Nobel Week Lights 2026 walk",
+      sv: "Följ ljuset: en promenad genom Nobel Week Lights 2026",
+    },
+    description: {
+      es: "Guía (PDF) para un paseo nocturno por Estocolmo: 8 paradas entre obras de luz, premios Nobel y la historia de la ciudad. Del 5 al 13 de diciembre.",
+      en: "A guide (PDF, in Spanish) to an evening walk through Stockholm: 8 stops among light artworks, Nobel Prizes and the city's history. 5–13 December.",
+      sv: "En guide (pdf, på spanska) till en kvällspromenad genom Stockholm: 8 stopp bland ljuskonstverk, Nobelpris och stadens historia. 5–13 december.",
+    },
+    link: "https://aichis-org.github.io/assets/docs/siguiendo-la-luz-nobel-week-lights-2026.pdf",
+  },
   {
     title: {
       es: "Guía: instalarte en Suecia como científico/a chileno/a",
