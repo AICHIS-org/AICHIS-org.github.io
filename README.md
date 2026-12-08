@@ -27,7 +27,7 @@ It is organised in plain language and contains everything you'll normally change
 | Add a **partner** (Collaborations) | Copy a `{ ... }` block in the `PARTNERS` list and change the values. The logo goes in `assets/img/partners/`. |
 | Add an **Explora Nobel edition** | Copy a `{ ... }` block in the `EXPLORA_EDITIONS` list (`state: "done"` or `"upcoming"`). Each year becomes a tab. |
 | Add a **link to an Explora Nobel year** | Copy a `{ date, title, description, link, image }` block inside that year's `resources` list. The preview picture goes in `assets/img/explora/`. |
-| Add / edit a **resource**     | Copy a `{ ... }` block in the `RESOURCES` list and change the values. |
+| Add / edit a **resource**     | Copy a `{ ... }` block in the `RESOURCES` list and change the values. To share a file (e.g. a PDF), save it in `assets/docs/` and link to `https://aichis-org.github.io/assets/docs/<file name>`. |
 
 Keep the quotes `" "` and commas `,` exactly as shown. That's it.
 
@@ -139,6 +139,7 @@ assets/
   css/styles.css                 Styles + colour palette
   js/content.js                  ← ALL text, profiles and resources live here
   js/main.js                     Rendering + language switching (no need to edit)
+  docs/                          Files shared in Resources (e.g. PDF guides)
   img/logo.png                   Logo (colour, on white — header)
   img/logo-white.png             Logo (white — footer, dark background)
   img/favicon.svg                Browser-tab icon

@@ -1518,9 +1518,24 @@ const PARTNERS = [
    Each resource has a title, a short description and a link.
    Titles and descriptions can be translated per language.
    To add a resource, copy one { ... } block and edit the values.
+   To share a file (e.g. a PDF), save it in assets/docs/ and link to it with
+   its full address: https://aichis-org.github.io/assets/docs/<file name>
    ========================================================================= */
 
 const RESOURCES = [
+  {
+    title: {
+      es: "Siguiendo la luz: un paseo por Nobel Week Lights 2026",
+      en: "Following the light: a Nobel Week Lights 2026 walk",
+      sv: "Följ ljuset: en promenad genom Nobel Week Lights 2026",
+    },
+    description: {
+      es: "Guía (PDF) para un paseo nocturno por Estocolmo: 8 paradas entre obras de luz, premios Nobel y la historia de la ciudad. Del 5 al 13 de diciembre.",
+      en: "A guide (PDF, in Spanish) to an evening walk through Stockholm: 8 stops among light artworks, Nobel Prizes and the city's history. 5–13 December.",
+      sv: "En guide (pdf, på spanska) till en kvällspromenad genom Stockholm: 8 stopp bland ljuskonstverk, Nobelpris och stadens historia. 5–13 december.",
+    },
+    link: "https://aichis-org.github.io/assets/docs/siguiendo-la-luz-nobel-week-lights-2026.pdf",
+  },
   {
     title: {
       es: "Guía: instalarte en Suecia como científico/a chileno/a",
